@@ -4,7 +4,7 @@ FROM ${NODE_IMAGE} AS base
 # Node.js no longer ships Corepack, so pnpm comes from its own image
 # (https://pnpm.io/docker), tagged with the version that `devEngines` pins,
 # because `pmOnFail: ignore` keeps pnpm from switching to it.
-COPY --from=ghcr.io/pnpm/pnpm:12.22.0@sha256:81346f048d668195928d441b80efc0df300474ed8bf81789e4554ec0079079d0 /opt/pnpm /opt/pnpm
+COPY --from=ghcr.io/pnpm/pnpm:12.30.1@sha256:3124aecab7198bf53e203bad0cb9bb21e07840bffaad6482737bc7ec28c4a448 /opt/pnpm /opt/pnpm
 RUN for bin in pnpm pn pnpx pnx; do ln -s "/opt/pnpm/$bin" "/usr/local/bin/$bin"; done
 WORKDIR /app
 
