@@ -112,10 +112,10 @@ importers:
         version: 5.108.2(@types/react@19.3.0)(react@19.3.0)
       '@trpc/client':
         specifier: 'catalog:'
-        version: 11.29.5(@trpc/server@11.29.5(fastify@5.12.8)(typescript@6.0.3))(typescript@6.0.3)
+        version: 11.29.5(@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.8)(typescript@6.0.3)
+        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.27(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -256,8 +256,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/core
       '@fastify/helmet':
-        specifier: ^13.2.0
-        version: 13.2.0
+        specifier: ^13.2.1
+        version: 13.2.1
       '@fastify/rate-limit':
         specifier: ^11.2.2
         version: 11.3.0
@@ -266,7 +266,7 @@ importers:
         version: 9.2.2
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.8)(typescript@6.0.3)
+        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.27(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -277,8 +277,8 @@ importers:
         specifier: 'catalog:'
         version: 4.1.5
       fastify:
-        specifier: ^5.12.8
-        version: 5.12.8
+        specifier: ^5.12.10
+        version: 5.12.10
       fastify-plugin:
         specifier: ^6.0.1
         version: 6.0.1
@@ -327,7 +327,7 @@ importers:
         version: link:../database
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.8)(typescript@6.0.3)
+        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.27(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.1.5(effect@4.1.5))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.1.5)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -1572,8 +1572,8 @@ packages:
   '@fastify/forwarded@3.1.2':
     resolution: {integrity: sha512-89WiRG+hW3VQSfCwg4Hb8b43PeyEX15K5+lEfsZ4EUth/FyOjS/lv8HsVuswUNXWiSnxMGNouE/fq/0w3VumHQ==}
 
-  '@fastify/helmet@13.2.0':
-    resolution: {integrity: sha512-2u41U5hR9o1u3HUHLT3Njp7vWuWw+XXw8qCBwVY17pRQAN179YYKiU9f7/qEn1ITabgNTkq/Yk6gmrYPSraagA==}
+  '@fastify/helmet@13.2.1':
+    resolution: {integrity: sha512-MRrH6nA7Xx89yJqYgycvVfzAnXsfoZtpFVRyqy7Kt+WphRDRsnSKjBTHbzruw9sRVGGwW6CcHRliFL7ycRDeiQ==}
 
   '@fastify/merge-json-schemas@0.2.2':
     resolution: {integrity: sha512-d/gx9sRbUCVgGRGzma46wLcwiY8noTqO2Nmjg/vbTARxHRE5bdh5PIL8s97Lt1X7ScRWRW52eVYxwIoPwIdVUA==}
@@ -4891,8 +4891,8 @@ packages:
   fastify-plugin@6.0.1:
     resolution: {integrity: sha512-4wW4RxSmvPXLrh5mgQEiu43qU3bw44N2ss4FTkTkQIbprUhE+/s43QX0j/ttcztdWK7PEkHqVthdc5GdEGDvjA==}
 
-  fastify@5.12.8:
-    resolution: {integrity: sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==}
+  fastify@5.12.10:
+    resolution: {integrity: sha512-ieKIElsU4FcDj/7IQ9y3WivB9MKY7z5c7g3MkKysqb+kW2aG5cQ9SPTY8DD7sM8uqWq1/PidFT/6GczhUZaaMg==}
 
   fastq@1.20.3:
     resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
@@ -9050,7 +9050,7 @@ snapshots:
 
   '@fastify/forwarded@3.1.2': {}
 
-  '@fastify/helmet@13.2.0':
+  '@fastify/helmet@13.2.1':
     dependencies:
       fastify-plugin: 6.0.1
       helmet: 8.3.0
@@ -10208,16 +10208,16 @@ snapshots:
 
   '@tokenizer/token@0.3.0': {}
 
-  '@trpc/client@11.29.5(@trpc/server@11.29.5(fastify@5.12.8)(typescript@6.0.3))(typescript@6.0.3)':
+  '@trpc/client@11.29.5(@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@trpc/server': 11.29.5(fastify@5.12.8)(typescript@6.0.3)
+      '@trpc/server': 11.29.5(fastify@5.12.10)(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@trpc/server@11.29.5(fastify@5.12.8)(typescript@6.0.3)':
+  '@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
     optionalDependencies:
-      fastify: 5.12.8
+      fastify: 5.12.10
 
   '@tsconfig/node-ts@23.6.5': {}
 
@@ -12459,7 +12459,7 @@ snapshots:
 
   fastify-plugin@6.0.1: {}
 
-  fastify@5.12.8:
+  fastify@5.12.10:
     dependencies:
       '@fastify/ajv-compiler': 4.0.8
       '@fastify/error': 4.3.0
