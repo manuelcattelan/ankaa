@@ -2,7 +2,7 @@ import type { AppRouter } from "@ankaa/api/trpc/app-router";
 import type { TRPCClient } from "@trpc/client";
 import type * as Schema from "effect/Schema";
 
-import { createTRPCClient, httpBatchLink } from "@trpc/client";
+import { createTRPCClient, httpBatchLink, routerType } from "@trpc/client";
 import * as Effect from "effect/Effect";
 
 import type { AuthClient } from "#/shared/services/make-authentication-client.ts";
@@ -40,7 +40,7 @@ export function makeTrpcClient({
     options?: RequestInit,
   ) => Promise<Response>;
 }) {
-  const trpc = createTRPCClient<AppRouter>({
+  const trpc = createTRPCClient({
     links: [
       httpBatchLink({
         // The session travels in the cookie header that the better-auth
@@ -60,6 +60,7 @@ export function makeTrpcClient({
         url: `${apiUrl}/trpc`,
       }),
     ],
+    router: routerType<AppRouter>(),
   });
 
   function refetchSession() {

@@ -13,11 +13,11 @@ catalogs:
       specifier: ^1.7.31
       version: 1.7.31
     '@trpc/client':
-      specifier: 11.29.5
-      version: 11.29.5
+      specifier: 11.36.15
+      version: 11.36.15
     '@trpc/server':
-      specifier: 11.29.5
-      version: 11.29.5
+      specifier: 11.36.15
+      version: 11.36.15
     '@types/node':
       specifier: ^26.6.6
       version: 26.6.6
@@ -112,10 +112,10 @@ importers:
         version: 5.108.2(@types/react@19.3.0)(react@19.3.0)
       '@trpc/client':
         specifier: 'catalog:'
-        version: 11.29.5(@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)
+        version: 11.36.15(@trpc/server@11.36.15(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
+        version: 11.36.15(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.31(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -266,7 +266,7 @@ importers:
         version: 9.2.2
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
+        version: 11.36.15(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.31(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -327,7 +327,7 @@ importers:
         version: link:../database
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.29.5(fastify@5.12.10)(typescript@6.0.3)
+        version: 11.36.15(fastify@5.12.10)(typescript@6.0.3)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.31(drizzle-kit@1.0.0-rc.5(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7)))(drizzle-orm@1.0.0-rc.5(@effect/sql-pg@4.2.1(effect@4.2.1))(@sinclair/typebox@0.34.52)(@types/pg@8.23.1)(effect@4.2.1)(pg@8.23.1)(zod@4.6.7))(pg@8.23.1)(react-dom@19.3.1(react@19.3.0))(react@19.3.0)(vitest@5.1.1(@types/node@26.6.6)(jsdom@26.1.0(supports-color@8.1.1))(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
@@ -2772,14 +2772,14 @@ packages:
   '@tokenizer/token@0.3.0':
     resolution: {integrity: sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==}
 
-  '@trpc/client@11.29.5':
-    resolution: {integrity: sha512-EGebaRjt/rDHt7gJ6nv262nLRPalzwSyI/dEMYtA+PBEy/HxhoVUW3bQqyE34cozJNj2HAgB+TqXVe76pWGk+Q==}
+  '@trpc/client@11.36.15':
+    resolution: {integrity: sha512-2vtexava9PsC7GM/G7QXjDeSFnOxTD+tzJ6oSPw96TKyoyatO6mkvRsvNkVWCvQwuTZt03CZUY1eDaokTga33A==}
     peerDependencies:
-      '@trpc/server': 11.29.5
+      '@trpc/server': 11.36.15
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.29.5':
-    resolution: {integrity: sha512-8ET3fqBo4byVkjLNU047NFwmT3JQIjZCVpdJwanb6Tpv7b5P3M9pjN7JofqGyDQZaDR5XLkWX2hWrsIpjtt5wA==}
+  '@trpc/server@11.36.15':
+    resolution: {integrity: sha512-DVkajQXJurSAmRZvMHje2FdHR31y90S9agENaDf3LTJDvQR5l9c2wVn/66mL/VTUnmWzw8yVVi93cyPr87q9rA==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -10209,12 +10209,12 @@ snapshots:
 
   '@tokenizer/token@0.3.0': {}
 
-  '@trpc/client@11.29.5(@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)':
+  '@trpc/client@11.36.15(@trpc/server@11.36.15(fastify@5.12.10)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@trpc/server': 11.29.5(fastify@5.12.10)(typescript@6.0.3)
+      '@trpc/server': 11.36.15(fastify@5.12.10)(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@trpc/server@11.29.5(fastify@5.12.10)(typescript@6.0.3)':
+  '@trpc/server@11.36.15(fastify@5.12.10)(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
     optionalDependencies:
