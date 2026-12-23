@@ -1,10 +1,10 @@
-ARG NODE_IMAGE=node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc
+ARG NODE_IMAGE=node:26-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 
 FROM ${NODE_IMAGE} AS base
 # Node.js no longer ships Corepack, so pnpm comes from its own image
 # (https://pnpm.io/docker), tagged with the version that `devEngines` pins,
 # because `pmOnFail: ignore` keeps pnpm from switching to it.
-COPY --from=ghcr.io/pnpm/pnpm:12.22.0@sha256:81346f048d668195928d441b80efc0df300474ed8bf81789e4554ec0079079d0 /opt/pnpm /opt/pnpm
+COPY --from=ghcr.io/pnpm/pnpm:12.30.1@sha256:3124aecab7198bf53e203bad0cb9bb21e07840bffaad6482737bc7ec28c4a448 /opt/pnpm /opt/pnpm
 RUN for bin in pnpm pn pnpx pnx; do ln -s "/opt/pnpm/$bin" "/usr/local/bin/$bin"; done
 WORKDIR /app
 
@@ -12,7 +12,7 @@ FROM base AS prune
 COPY . .
 # The version that `pnpm-lock.yaml` resolves for the root's `turbo`, so the
 # prune is reproducible.
-RUN pnpm dlx turbo@2.11.13 prune @ankaa/server --docker
+RUN pnpm dlx turbo@2.11.17 prune @ankaa/server --docker
 
 FROM base AS install
 COPY --from=prune /app/out/json/ .
