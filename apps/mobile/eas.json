@@ -3,7 +3,7 @@
     "production": {
       "autoIncrement": true,
       "environment": "production",
-      "node": "26.13.0",
+      "node": "26.15.1",
       "pnpm": "12.30.1"
     }
   },
